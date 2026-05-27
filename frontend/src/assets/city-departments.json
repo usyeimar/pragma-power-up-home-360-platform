@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Valledupar",
+    "department": "Cesar"
+  },
+  {
+    "id": 2,
+    "name": "Bogotá",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 3,
+    "name": "Zipaquirá",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 4,
+    "name": "Chía",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 5,
+    "name": "Soacha",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 6,
+    "name": "Facatativá",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 7,
+    "name": "Madrid",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 8,
+    "name": "Cajicá",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 9,
+    "name": "Guatavita",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 10,
+    "name": "Sesquilé",
+    "department": "Cundinamarca"
+  },
+  {
+    "id": 11,
+    "name": "Tocancipá",
+    "department": "Cundinamarca"
+  }
+]

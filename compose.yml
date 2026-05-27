@@ -3,7 +3,7 @@ version: '3.8'
 services:
   service-gateway:
     build:
-      context: ./service-gateway
+      context: ./backend/service-gateway
     container_name: service-gateway
     ports:
       - "${SERVER_PORT_API_GATEWAY}:${SERVER_PORT_API_GATEWAY}"
@@ -28,7 +28,7 @@ services:
 
   service-discovery:
     build:
-      context: ./service-discovery
+      context: ./backend/service-discovery
     container_name: service-discovery
     ports:
       - "${SERVICE_DISCOVERY_PORT}:${SERVICE_DISCOVERY_PORT}"
@@ -81,7 +81,7 @@ services:
 
   service-user:
     build:
-      context: ./service-user
+      context: ./backend/service-user
     container_name: service-user
     environment:
       EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE}
@@ -117,7 +117,7 @@ services:
 
   service-home:
     build:
-      context: ./service-home
+      context: ./backend/service-home
     container_name: service-home
     environment:
       EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE}
@@ -139,7 +139,7 @@ services:
 
   service-visits:
     build:
-      context: ./service-visits
+      context: ./backend/service-visits
     container_name: service-visits
     environment:
       EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE}
@@ -159,7 +159,7 @@ services:
 
   service-transactions:
     build:
-      context: ./service-transactions
+      context: ./backend/service-transactions
     container_name: service-transactions
     environment:
       EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: ${EUREKA_CLIENT_SERVICEURL_DEFAULTZONE}

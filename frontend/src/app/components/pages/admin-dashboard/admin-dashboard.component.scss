@@ -1,0 +1,15 @@
+.admin-dashboard-page {
+  padding: 20px;
+
+  &__title {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2em;
+  }
+
+
+  &__paragraph {
+    color: #666;
+    line-height: 1.6;
+  }
+}
