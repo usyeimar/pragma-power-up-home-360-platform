@@ -12,8 +12,8 @@ Antes de comenzar, asegúrate de tener instalados los siguientes componentes en 
 ## 📥 Clone the Repository
 
 ```bash
-git clone https://github.com/usyeimar/pragma-power-up-backend-home-360.git
-cd pragma-power-up-backend-home-360
+git clone https://github.com/usyeimar/pragma-power-up-home-360-platform.git
+cd pragma-power-up-home-360-platform
 ```
 
 ## 🍄 Configurar archivo `.env` (opcional)
